@@ -1,0 +1,17 @@
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #1c2733;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+header { border-bottom: 2px solid #1f4e79; }
+h1, h2 { color: #1f4e79; line-height: 1.25; }
+nav { display: flex; gap: 20px; padding-bottom: 12px; }
+a { color: #1f4e79; }
+img { width: 100%; height: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; border-bottom: 1px solid #c9d3dc; text-align: left; }
+footer { margin-top: 40px; color: #56636f; font-size: 0.9rem; }
